@@ -64,31 +64,16 @@ Benefits include:
 
 # Docs-as-Code
 
-Modern documentation is treated like source code.
+Modern documentation follows the same collaborative workflow as software development. Documentation changes are version-controlled, peer-reviewed, and published alongside the product.
 
-Typical workflow:
+## Typical Workflow
 
-```
-Plan
-   │
-   ▼
-Write in Markdown
-   │
-   ▼
-Review using Pull Requests
-   │
-   ▼
-Approve
-   │
-   ▼
-Merge
-   │
-   ▼
-Publish
-   │
-   ▼
-Maintain
-```
+1. **Plan** – Define the documentation scope and identify the target audience.
+2. **Author** – Create or update content using Markdown.
+3. **Review** – Submit changes through a Pull Request for technical and editorial review.
+4. **Approve** – Validate the content for accuracy, completeness, and quality.
+5. **Publish** – Merge approved changes and deploy the updated documentation.
+6. **Maintain** – Continuously update content to reflect product enhancements and new releases.
 
 Version control makes documentation easier to review, update, and maintain alongside software releases.
 
